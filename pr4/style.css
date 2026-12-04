@@ -5,23 +5,20 @@
 }
 
 body {
-  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  color: #333333;
-  background-color: #ffffff;
-  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #fff;
 }
 
-/* Шапка сайта */
-.site-header {
-  background-color: #ffffff;
+/* Шапка */
+.header {
+  background-color: #fff;
   height: 80px;
   display: flex;
   align-items: center;
-  position: relative;
-  z-index: 20;
 }
 
-.header-container {
+.header-inner {
   width: 100%;
   max-width: 1140px;
   margin: 0 auto;
@@ -36,7 +33,6 @@ body {
   font-weight: 700;
   color: #b3b3b3;
   text-decoration: none;
-  letter-spacing: -0.5px;
 }
 
 .menu-toggle {
@@ -56,84 +52,74 @@ body {
   display: block;
   width: 100%;
   height: 3px;
-  background-color: #222222;
+  background-color: #222;
   border-radius: 2px;
 }
 
-/* Выдвижное меню на чистом CSS */
-.nav-drawer {
+.menu {
+  display: none;
   position: fixed;
   top: 0;
-  right: -280px;
-  width: 260px;
+  right: 0;
+  width: 240px;
   height: 100vh;
   background-color: #262626;
   padding: 28px 24px;
-  transition: right 0.3s ease;
-  z-index: 30;
-  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.25);
+  z-index: 10;
 }
 
-.menu-toggle:checked ~ .nav-drawer {
-  right: 0;
+.menu-toggle:checked ~ .menu {
+  display: block;
 }
 
-.close-btn {
+.menu-close {
   display: block;
   text-align: right;
   font-size: 30px;
   line-height: 1;
-  color: #ffffff;
+  color: #fff;
   cursor: pointer;
   margin-bottom: 24px;
 }
 
-.nav-list {
+.menu-list {
   list-style: none;
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-.nav-list a {
-  color: #ffffff;
+.menu-list a {
+  color: #fff;
   text-decoration: none;
   font-size: 18px;
   display: block;
   padding: 6px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid #444;
 }
 
-.nav-list a:hover {
+.menu-list a:hover {
   color: #8ec5d6;
 }
 
-/* Основная секция с карточками */
-.hero-section {
+/* Основная часть */
+.main {
   background-color: #6dadbf;
   position: relative;
   overflow: hidden;
   padding: 120px 24px 110px;
-  min-height: 920px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
-.bg-blob {
+.bg-shape {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   width: 960px;
-  max-width: none;
-  height: auto;
   z-index: 0;
-  pointer-events: none;
 }
 
-/* Сетка из 6 карточек на Flexbox (2 колонки x 3 ряда) */
-.cards-container {
+.cards {
   position: relative;
   z-index: 1;
   width: 100%;
@@ -147,16 +133,10 @@ body {
 
 .card {
   width: calc(50% - 14px);
-  background-color: #ffffff;
+  background-color: #fff;
   border: 2px solid #5998ab;
   border-radius: 22px 0 22px 0;
   padding: 32px 30px 38px;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 28px rgba(34, 78, 92, 0.2);
 }
 
 .card-number {
@@ -171,67 +151,46 @@ body {
   font-style: italic;
   font-size: 16px;
   line-height: 1.75;
-  color: #555555;
+  color: #555;
 }
 
-/* Подвал сайта */
-.site-footer {
-  background-color: #333333;
-  color: #ffffff;
+/* Подвал */
+.footer {
+  background-color: #333;
+  color: #fff;
   text-align: center;
   padding: 52px 24px 40px;
 }
 
-.footer-container {
+.footer-inner {
   max-width: 520px;
   margin: 0 auto;
 }
 
-.footer-lead {
+.footer-text {
   font-size: 14px;
   line-height: 1.7;
   color: #e5e5e5;
   margin-bottom: 52px;
 }
 
-.footer-meta {
+.footer-links {
   font-size: 13px;
-  color: #cccccc;
+  color: #ccc;
 }
 
-.footer-meta a {
+.footer-links a {
   color: #a5ced9;
   text-decoration: underline;
 }
 
-.footer-meta a:hover {
-  color: #ffffff;
+.footer-links a:hover {
+  color: #fff;
 }
 
-/* Планшетная адаптация */
-@media (max-width: 900px) {
-  .hero-section {
-    padding: 84px 24px;
-  }
-
-  .bg-blob {
-    width: 920px;
-  }
-
-  .cards-container {
-    max-width: 680px;
-    gap: 22px;
-  }
-
-  .card {
-    width: calc(50% - 11px);
-    padding: 26px 24px 32px;
-  }
-}
-
-/* Мобильная адаптация */
+/* Адаптив */
 @media (max-width: 640px) {
-  .site-header {
+  .header {
     height: 68px;
   }
 
@@ -239,16 +198,15 @@ body {
     font-size: 28px;
   }
 
-  .hero-section {
+  .main {
     padding: 56px 18px 64px;
-    min-height: auto;
   }
 
-  .bg-blob {
+  .bg-shape {
     width: 640px;
   }
 
-  .cards-container {
+  .cards {
     flex-direction: column;
     align-items: center;
     gap: 20px;
@@ -269,11 +227,11 @@ body {
     font-size: 15px;
   }
 
-  .site-footer {
+  .footer {
     padding: 40px 18px 32px;
   }
 
-  .footer-lead {
+  .footer-text {
     margin-bottom: 32px;
   }
 }
