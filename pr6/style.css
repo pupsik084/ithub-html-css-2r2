@@ -1,0 +1,754 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", "Poppins", Arial, sans-serif;
+  color: #666666;
+  background-color: #ffffff;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 96px 0;
+}
+
+/* Общие заголовки секций */
+.section-heading {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 60px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222222;
+  text-transform: capitalize;
+  margin-bottom: 18px;
+  position: relative;
+  padding-bottom: 18px;
+}
+
+.section-heading h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 3px;
+  background-color: #fdc657;
+}
+
+.section-heading p {
+  font-size: 16px;
+  color: #666666;
+}
+
+.section-heading-light h2 {
+  color: #ffffff;
+}
+
+.section-heading-light p {
+  color: #cccccc;
+}
+
+/* Шапка сайта */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgba(24, 24, 24, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  min-height: 76px;
+}
+
+.brand-logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #ffffff;
+}
+
+.brand-logo span {
+  color: #fdc657;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.nav-burger {
+  display: none;
+  width: 28px;
+  height: 20px;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  justify-self: end;
+}
+
+.nav-burger span {
+  height: 3px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 2px;
+}
+
+.main-nav {
+  justify-self: end;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-list a {
+  color: #e5e5e5;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 6px 0;
+  transition: color 0.2s ease;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  color: #fdc657;
+}
+
+/* Hero секция */
+.hero-section {
+  position: relative;
+  min-height: 620px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(253, 198, 87, 0.18), transparent 45%),
+    radial-gradient(circle at 82% 75%, rgba(253, 198, 87, 0.14), transparent 40%),
+    linear-gradient(135deg, #16181d 0%, #242933 52%, #1b1d22 100%);
+  overflow: hidden;
+  padding: 80px 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 820px;
+}
+
+.hero-kicker {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #fdc657;
+  margin-bottom: 18px;
+}
+
+.hero-title {
+  font-size: 84px;
+  font-weight: 700;
+  line-height: 1.08;
+  margin-bottom: 24px;
+  letter-spacing: -1px;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: #dcdcdc;
+  max-width: 640px;
+  margin: 0 auto 38px;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-gold {
+  background-color: #fdc657;
+  color: #222222;
+}
+
+.btn-gold:hover {
+  background-color: #ffffff;
+  color: #222222;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+}
+
+.btn-outline:hover {
+  border-color: #fdc657;
+  color: #fdc657;
+  transform: translateY(-2px);
+}
+
+/* Преимущества — CSS Grid 4 колонки */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 32px 22px;
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+  background-color: #ffffff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  border-color: #fdc657;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  background-color: #fff6e0;
+  color: #d89b1e;
+  display: grid;
+  place-items: center;
+}
+
+.feature-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #777777;
+}
+
+/* Факты / счётчики — CSS Grid 4 колонки */
+.fun-fact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.fact-tile {
+  padding: 72px 24px;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+}
+
+.fact-1 { background: linear-gradient(135deg, #23262b, #17191d); }
+.fact-2 { background: linear-gradient(135deg, #2d3138, #1d2025); }
+.fact-3 { background: linear-gradient(135deg, #212529, #15171a); }
+.fact-4 { background: linear-gradient(135deg, #2c2f34, #1b1d21); }
+
+.fact-number {
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fdc657;
+  margin-bottom: 14px;
+}
+
+.fact-tile h4 {
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #f0f0f0;
+}
+
+/* Портфолио — CSS Grid 3 колонки x 2 ряда */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.portfolio-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  background-color: #222222;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.portfolio-item img {
+  width: 100%;
+  aspect-ratio: 600 / 440;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.portfolio-caption {
+  padding: 20px 22px;
+  background-color: #ffffff;
+  border: 1px solid #eeeeee;
+  border-top: none;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 6px;
+}
+
+.portfolio-caption h3 {
+  font-size: 18px;
+  color: #222222;
+  grid-column: 1 / -1;
+}
+
+.portfolio-tags {
+  font-size: 13px;
+  color: #8d8d8d;
+}
+
+.portfolio-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: #d89b1e;
+}
+
+.portfolio-item:hover img {
+  transform: scale(1.04);
+}
+
+.portfolio-link:hover {
+  color: #222222;
+}
+
+/* Отзывы — CSS Grid 3 колонки */
+.testimonial-section {
+  background: linear-gradient(135deg, #1f2228 0%, #2a2e35 100%);
+  padding: 96px 0;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.testimonial-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 3px solid #fdc657;
+  padding: 32px 26px;
+  border-radius: 4px;
+  display: grid;
+  align-content: space-between;
+  gap: 24px;
+}
+
+.quote-text {
+  font-family: Georgia, "Playfair Display", serif;
+  font-style: italic;
+  font-size: 16px;
+  color: #ececec;
+  line-height: 1.75;
+}
+
+.quote-author strong {
+  display: block;
+  color: #fdc657;
+  font-size: 16px;
+}
+
+.quote-author span {
+  font-size: 13px;
+  color: #aaaaaa;
+}
+
+/* Блог — CSS Grid 3 колонки */
+.blog-section {
+  background-color: #f4f4f4;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.blog-card {
+  background-color: #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.blog-thumb img {
+  width: 100%;
+  aspect-ratio: 600 / 360;
+  object-fit: cover;
+}
+
+.blog-body {
+  padding: 26px 24px 28px;
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.blog-date {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #d89b1e;
+}
+
+.blog-body h3 {
+  font-size: 19px;
+  line-height: 1.35;
+  color: #222222;
+}
+
+.blog-body p {
+  font-size: 14px;
+  color: #666666;
+}
+
+.read-more {
+  font-size: 13px;
+  font-weight: 700;
+  color: #222222;
+  margin-top: 6px;
+}
+
+.read-more:hover {
+  color: #d89b1e;
+}
+
+/* Команда — CSS Grid 5 колонок */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.team-card {
+  background-color: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  border-color: #fdc657;
+}
+
+.team-card img {
+  width: 100%;
+  aspect-ratio: 360 / 440;
+  object-fit: cover;
+}
+
+.team-info {
+  padding: 16px 12px;
+}
+
+.team-info h3 {
+  font-size: 16px;
+  color: #222222;
+  margin-bottom: 4px;
+}
+
+.team-info span {
+  font-size: 13px;
+  color: #8d8d8d;
+}
+
+/* Логотипы партнёров — CSS Grid 5 колонок */
+.brands-section {
+  background-color: #f4f4f4;
+  border-top: 1px solid #e7e7e7;
+  border-bottom: 1px solid #e7e7e7;
+  padding: 46px 0;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+.brand-badge {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #8d8d8d;
+  padding: 12px 8px;
+  border: 1px solid #dddddd;
+  background-color: #ffffff;
+  border-radius: 3px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.brand-badge:hover {
+  color: #222222;
+  border-color: #fdc657;
+}
+
+/* Подвал сайта — CSS Grid 4 колонки */
+.site-footer {
+  background-color: #222222;
+  color: #bbbbbb;
+  padding-top: 72px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 36px;
+  padding-bottom: 56px;
+}
+
+.footer-widget h3 {
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #ffffff;
+  margin-bottom: 22px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-widget h3::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 34px;
+  height: 2px;
+  background-color: #fdc657;
+}
+
+.footer-widget p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #fdc657;
+}
+
+.footer-post {
+  margin-bottom: 16px;
+}
+
+.footer-post a {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer-post a:hover {
+  color: #fdc657;
+}
+
+.footer-post span {
+  font-size: 12px;
+  color: #8d8d8d;
+}
+
+.newsletter-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  margin-top: 14px;
+}
+
+.newsletter-form input {
+  padding: 11px 12px;
+  border: 1px solid #3c3c3c;
+  background-color: #2c2c2c;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.newsletter-form input:focus {
+  border-color: #fdc657;
+}
+
+.newsletter-form button {
+  padding: 11px 18px;
+  border: none;
+  background-color: #fdc657;
+  color: #222222;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.newsletter-form button:hover {
+  background-color: #ffffff;
+}
+
+.footer-bottom {
+  background-color: #191919;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #8d8d8d;
+}
+
+/* Адаптация под планшеты */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 62px;
+  }
+
+  .features-grid,
+  .fun-fact-grid,
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portfolio-grid,
+  .testimonials-grid,
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-grid,
+  .brands-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Адаптация под смартфоны */
+@media (max-width: 640px) {
+  .section {
+    padding: 64px 0;
+  }
+
+  .nav-burger {
+    display: flex;
+  }
+
+  .main-nav {
+    display: none;
+    grid-column: 1 / -1;
+    justify-self: stretch;
+    padding: 12px 0 20px;
+  }
+
+  .nav-toggle:checked ~ .main-nav {
+    display: block;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-section {
+    min-height: 460px;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .features-grid,
+  .fun-fact-grid,
+  .portfolio-grid,
+  .testimonials-grid,
+  .blog-grid,
+  .team-grid,
+  .brands-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

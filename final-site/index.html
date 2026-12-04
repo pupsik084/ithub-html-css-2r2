@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ДагТур — Авторские туры по Дагестану</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Фиксированная шапка и навигация -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark" aria-hidden="true">&#9650;</span>
+        Даг<span>Тур</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="burger" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Навигация по сайту">
+        <ul class="nav-list">
+          <li><a href="#routes">Маршруты</a></li>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#program">Программа</a></li>
+          <li><a href="#tariffs">Тарифы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#booking" class="nav-cta">Забронировать</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ЭКРАН 1: Главный баннер (Hero) -->
+  <section id="hero" class="hero">
+    <div class="hero-mountains" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <span class="hero-badge">АВТОРСКИЕ ПУТЕШЕСТВИЯ ИЗ МАХАЧКАЛЫ</span>
+      <h1>Откройте настоящий Дагестан</h1>
+      <p class="hero-lead">
+        Бирюзовый Сулакский каньон, древние горные аулы, водопады и тёплое кавказское гостеприимство
+        в камерных группах до 8 человек с местными гидами.
+      </p>
+      <div class="hero-buttons">
+        <a href="#routes" class="btn btn-primary">Выбрать маршрут</a>
+        <a href="#booking" class="btn btn-ghost">Оставить заявку</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <strong>12+</strong>
+          <span>авторских маршрутов</span>
+        </div>
+        <div class="stat-pill">
+          <strong>2 400+</strong>
+          <span>довольных туристов</span>
+        </div>
+        <div class="stat-pill">
+          <strong>4.9 / 5</strong>
+          <span>средняя оценка</span>
+        </div>
+      </div>
+
+      <a href="#routes" class="scroll-hint" aria-label="Перейти к маршрутам">&#8595;</a>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 2: Популярные маршруты (CSS Grid 3 x 2) -->
+  <section id="routes" class="section routes-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">КУДА ПОЕДЕМ</span>
+        <h2>Популярные маршруты по Дагестану</h2>
+        <p>
+          Мы собрали самые живописные локации республики: от глубочайшего каньона Европы до
+          древнейшей крепости и золотого бархана.
+        </p>
+      </div>
+
+      <div class="routes-grid">
+        <article class="route-card">
+          <div class="route-media">
+            <img src="images/sulak.svg" alt="Сулакский каньон">
+            <span class="route-badge">Хит сезона</span>
+          </div>
+          <div class="route-body">
+            <div class="route-meta">
+              <span>1 день</span>
+              <span>Лёгкий маршрут</span>
+            </div>
+            <h3>Сулакский каньон</h3>
+            <p>
+              Смотровые площадки Дубки, прогулка на катере по бирюзовой глади реки Сулак и обед со
+              свежей форелью в персиковом саду.
+            </p>
+            <div class="route-footer">
+              <strong class="route-price">4 500 &#8381;</strong>
+              <a href="#booking" class="route-link">Записаться &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card">
+          <div class="route-media">
+            <img src="images/gamsutl.svg" alt="Аул-призрак Гамсутль">
+            <span class="route-badge">Горы</span>
+          </div>
+          <div class="route-body">
+            <div class="route-meta">
+              <span>1 день</span>
+              <span>Средняя сложность</span>
+            </div>
+            <h3>Аул-призрак Гамсутль</h3>
+            <p>
+              Каменные дома на вершине горы, живописные Чохские террасы, Гунибская крепость и
+              виды на альпийские луга.
+            </p>
+            <div class="route-footer">
+              <strong class="route-price">5 200 &#8381;</strong>
+              <a href="#booking" class="route-link">Записаться &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card">
+          <div class="route-media">
+            <img src="images/derbent.svg" alt="Крепость Нарын-Кала в Дербенте">
+            <span class="route-badge">История</span>
+          </div>
+          <div class="route-body">
+            <div class="route-meta">
+              <span>1 день</span>
+              <span>Лёгкий маршрут</span>
+            </div>
+            <h3>Древний Дербент</h3>
+            <p>
+              Цитадель Нарын-Кала, уютные улочки магалов, старейшая Джума-мечеть, экраноплан «Лунь»
+              и закат на набережной Каспия.
+            </p>
+            <div class="route-footer">
+              <strong class="route-price">4 200 &#8381;</strong>
+              <a href="#booking" class="route-link">Записаться &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card">
+          <div class="route-media">
+            <img src="images/khunzakh.svg" alt="Плато Хунзах и водопад Тобот">
+            <span class="route-badge">Водопады</span>
+          </div>
+          <div class="route-body">
+            <div class="route-meta">
+              <span>1 день</span>
+              <span>Лёгкий маршрут</span>
+            </div>
+            <h3>Хунзах и водопад Тобот</h3>
+            <p>
+              Высокогорное плато на высоте 1600 метров, мощный 70-метровый водопад Тобот, каменная
+              чаша Матласа и озеро Мочох.
+            </p>
+            <div class="route-footer">
+              <strong class="route-price">4 900 &#8381;</strong>
+              <a href="#booking" class="route-link">Записаться &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card">
+          <div class="route-media">
+            <img src="images/saltinsky.svg" alt="Салтинский подземный водопад">
+            <span class="route-badge">Уникально</span>
+          </div>
+          <div class="route-body">
+            <div class="route-meta">
+              <span>1 день</span>
+              <span>Средняя сложность</span>
+            </div>
+            <h3>Салтинский водопад</h3>
+            <p>
+              Узкая живописная теснина, ведущая прямо в подземную пещеру, куда сверху сквозь свод
+              скалы падает поток воды и солнечный свет.
+            </p>
+            <div class="route-footer">
+              <strong class="route-price">4 800 &#8381;</strong>
+              <a href="#booking" class="route-link">Записаться &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card">
+          <div class="route-media">
+            <img src="images/sarykum.svg" alt="Бархан Сарыкум">
+            <span class="route-badge">Природа</span>
+          </div>
+          <div class="route-body">
+            <div class="route-meta">
+              <span>Пол дня</span>
+              <span>Лёгкий маршрут</span>
+            </div>
+            <h3>Бархан Сарыкум</h3>
+            <p>
+              Крупнейший песчаный бархан Евразии рядом с Махачкалой — золотые дюны, редкая флора
+              и потрясающие фото на рассвете и закате.
+            </p>
+            <div class="route-footer">
+              <strong class="route-price">3 200 &#8381;</strong>
+              <a href="#booking" class="route-link">Записаться &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 3: О компании и преимущества -->
+  <section id="about" class="section about-section">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <img src="images/about-mountains.svg" alt="Горные пейзажи Дагестана на закате">
+        <div class="experience-card">
+          <strong>6 лет</strong>
+          <span>организуем безопасные туры по всему Кавказу</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-tag">ПОЧЕМУ ДАГТУР</span>
+        <h2>Путешествие с комфортом и душой</h2>
+        <p class="about-lead">
+          Мы живём в Дагестане и знаем каждую смотровую точку, тихую горную тропу и уютный дом,
+          где вас угостят горячими чуду и чаем на горных травах.
+        </p>
+
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <span class="benefit-num">01</span>
+            <h3>Местные гиды</h3>
+            <p>Аттестованные проводники, которые увлекательно рассказывают об истории и культуре края.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-num">02</span>
+            <h3>Комфортный транспорт</h3>
+            <p>Современные внедорожники и минивэны с кондиционером и опытными водителями.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-num">03</span>
+            <h3>Камерные группы</h3>
+            <p>До 8 человек в машине — без спешки, больших автобусов и суеты на локациях.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-num">04</span>
+            <h3>Национальная кухня</h3>
+            <p>Традиционные обеды в гостеприимных семьях: хинкал, чуду, абрикосовая каша и урбеч.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 4: Программа 3-дневного тура и таблица тарифов -->
+  <section id="program" class="section program-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">КАК ПРОХОДИТ ТУР</span>
+        <h2>Программа на выходные и тарифы</h2>
+        <p>
+          Всё продумано заранее: трансфер из аэропорта или отеля в Махачкале, питание, билеты
+          и сопровождение гида.
+        </p>
+      </div>
+
+      <div class="program-layout">
+        <div class="timeline-card">
+          <h3>Пример маршрута «Выходные в горах»</h3>
+          <ol class="day-list">
+            <li>
+              <strong>День 1 — Бархан и каньон:</strong>
+              встреча в Махачкале, прогулка по бархану Сарыкум, смотровые Сулакского каньона,
+              катер по Чиркейскому водохранилищу и ужин в горах.
+            </li>
+            <li>
+              <strong>День 2 — Высокогорье и аулы:</strong>
+              Ирганайское водохранилище, Салтинский подземный водопад, восхождение в аул-призрак
+              Гамсутль и вечер у костра с чаем.
+            </li>
+            <li>
+              <strong>День 3 — Хунзах и Дербент:</strong>
+              водопад Тобот, каменная чаша Матласа, переезд к крепости Нарын-Кала и возвращение
+              в Махачкалу к вечеру.
+            </li>
+          </ol>
+
+          <h4 class="included-title">В стоимость каждого тура включено:</h4>
+          <ul class="included-list">
+            <li>Трансфер по всему маршруту на комфортном транспорте</li>
+            <li>Сопровождение местного гида и фото-остановки</li>
+            <li>Обеды национальной кухни и чай на горных травах</li>
+            <li>Входные билеты на смотровые площадки и в заповедники</li>
+          </ul>
+        </div>
+
+        <div id="tariffs" class="tariff-card">
+          <h3>Сравнение тарифов</h3>
+          <div class="table-wrap">
+            <table class="tariff-table">
+              <thead>
+                <tr>
+                  <th>Тариф</th>
+                  <th>Длительность</th>
+                  <th>Локации</th>
+                  <th>Цена</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Однодневный</strong></td>
+                  <td>1 день</td>
+                  <td>Сулакский каньон + Сарыкум</td>
+                  <td class="t-price">4 500 &#8381;</td>
+                </tr>
+                <tr class="featured-row">
+                  <td><strong>Выходные в горах</strong></td>
+                  <td>3 дня / 2 ночи</td>
+                  <td>Каньон, Гамсутль, Хунзах, Салта</td>
+                  <td class="t-price">24 900 &#8381;</td>
+                </tr>
+                <tr>
+                  <td><strong>Полный Дагестан</strong></td>
+                  <td>5 дней / 4 ночи</td>
+                  <td>Все главные горы + Дербент + Каспий</td>
+                  <td class="t-price">39 500 &#8381;</td>
+                </tr>
+                <tr>
+                  <td><strong>Индивидуальный</strong></td>
+                  <td>от 1 дня</td>
+                  <td>Личный маршрут и отдельный внедорожник</td>
+                  <td class="t-price">от 16 000 &#8381;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="tariff-note">
+            * Для студентов и компаний от 4 человек действует скидка 10%.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 5: Отзывы путешественников -->
+  <section id="reviews" class="section reviews-section">
+    <div class="container">
+      <div class="section-header section-header-light">
+        <span class="section-tag">ВПЕЧАТЛЕНИЯ ГОСТЕЙ</span>
+        <h2>Отзывы наших путешественников</h2>
+        <p>Живые эмоции тех, кто уже побывал с нами в горах Дагестана.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="stars" aria-label="Оценка 5 из 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">
+            Это была лучшая поездка за последние годы! Сулакский каньон на катере просто захватывает
+            дух, а гид Магомед показал такие смотровые точки, куда большие автобусы даже не доезжают.
+          </p>
+          <div class="review-author">
+            <span class="avatar">АК</span>
+            <div>
+              <strong>Анна Кузнецова</strong>
+              <span>г. Москва &middot; тур «Выходные в горах»</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="Оценка 5 из 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">
+            Организация на высоте: комфортный минивэн, вкуснейшие домашние чуду и аварский хинкал,
+            чёткий тайминг. В Гамсутле ощутили себя будто в другом веке!
+          </p>
+          <div class="review-author">
+            <span class="avatar">ДВ</span>
+            <div>
+              <strong>Дмитрий Волков</strong>
+              <span>г. Санкт-Петербург &middot; тур «Полный Дагестан»</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="Оценка 5 из 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">
+            Ездили с подругой на однодневный тур в Дербент и на бархан Сарыкум. Очень душевно,
+            безопасно и красиво — обязательно вернёмся летом ещё на 5 дней!
+          </p>
+          <div class="review-author">
+            <span class="avatar">ЕМ</span>
+            <div>
+              <strong>Елена Морозова</strong>
+              <span>г. Казань &middot; тур «Древний Дербент»</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 6: Форма бронирования и контакты -->
+  <section id="booking" class="section booking-section">
+    <div class="container booking-grid">
+      <div class="booking-info">
+        <span class="section-tag">СВЯЗАТЬСЯ С НАМИ</span>
+        <h2>Забронируйте своё путешествие</h2>
+        <p>
+          Оставьте заявку в форме справа — мы свяжемся с вами в течение 15 минут, поможем выбрать
+          удобные даты и ответим на любые вопросы по маршруту.
+        </p>
+
+        <ul class="contact-list">
+          <li>
+            <strong>Офис в Махачкале:</strong>
+            пр. Расула Гамзатова, 45, офис 12
+          </li>
+          <li>
+            <strong>Телефон:</strong>
+            +7 (928) 555-20-26
+          </li>
+          <li>
+            <strong>Электронная почта:</strong>
+            hello@dagtur-travel.example
+          </li>
+          <li>
+            <strong>Режим работы:</strong>
+            Ежедневно с 08:00 до 21:00 (МСК)
+          </li>
+        </ul>
+      </div>
+
+      <form class="booking-form" action="#booking">
+        <h3>Заявка на тур</h3>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guest-name">Ваше имя</label>
+            <input type="text" id="guest-name" name="name" placeholder="Например, Тимур" required>
+          </div>
+          <div class="form-group">
+            <label for="guest-phone">Телефон</label>
+            <input type="tel" id="guest-phone" name="phone" placeholder="+7 (999) 000-00-00" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tour-select">Выберите маршрут</label>
+            <select id="tour-select" name="tour">
+              <option value="sulak">Сулакский каньон (1 день)</option>
+              <option value="weekend" selected>Выходные в горах (3 дня)</option>
+              <option value="full">Полный Дагестан (5 дней)</option>
+              <option value="derbent">Древний Дербент (1 день)</option>
+              <option value="custom">Индивидуальный маршрут</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="tour-date">Желаемая дата</label>
+            <input type="date" id="tour-date" name="date">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <span class="radio-label">Формат поездки:</span>
+          <div class="radio-group">
+            <label class="inline-check">
+              <input type="radio" name="format" value="group" checked>
+              Сборная группа (до 8 чел.)
+            </label>
+            <label class="inline-check">
+              <input type="radio" name="format" value="private">
+              Индивидуальный тур
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="guest-comment">Пожелания</label>
+          <textarea id="guest-comment" name="comment" rows="3" placeholder="Количество человек, вопросы по питанию или трансферу..."></textarea>
+        </div>
+
+        <label class="inline-check consent-check">
+          <input type="checkbox" name="agree" required>
+          Согласен на обработку персональных данных
+        </label>
+
+        <button type="submit" class="btn btn-primary btn-full">Отправить заявку</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#hero" class="logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">&#9650;</span>
+          Даг<span>Тур</span>
+        </a>
+        <p>
+          Авторские путешествия по горам и побережью Дагестана. Показываем республику глазами
+          местных жителей.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="#routes">Маршруты</a></li>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#program">Программа</a></li>
+          <li><a href="#tariffs">Тарифы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Локации</h4>
+        <ul>
+          <li><a href="#routes">Сулакский каньон</a></li>
+          <li><a href="#routes">Аул Гамсутль</a></li>
+          <li><a href="#routes">Крепость Нарын-Кала</a></li>
+          <li><a href="#routes">Водопад Тобот</a></li>
+          <li><a href="#routes">Бархан Сарыкум</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <p>г. Махачкала, пр. Р. Гамзатова, 45</p>
+        <p>+7 (928) 555-20-26</p>
+        <p>hello@dagtur-travel.example</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 ДагТур. Итоговый проект по курсу «Основы HTML/CSS».</p>
+        <p>Нуцалханов Нуцалхан, группа 2Р2</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

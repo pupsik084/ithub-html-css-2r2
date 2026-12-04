@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1b5e7a"/><stop offset="100%" stop-color="#87cde0"/></linearGradient>
+    <linearGradient id="river1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2ee6d6"/><stop offset="100%" stop-color="#0b9ca8"/></linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky1)"/>
+  <circle cx="520" cy="78" r="34" fill="#ffe082" opacity="0.9"/>
+  <polygon points="0,210 130,115 270,195 400,125 540,185 640,130 640,400 0,400" fill="#4f6d6a"/>
+  <!-- Left canyon wall -->
+  <polygon points="0,145 235,205 290,400 0,400" fill="#3b4d44"/>
+  <polygon points="0,185 185,240 230,400 0,400" fill="#2c3b34"/>
+  <!-- Right canyon wall -->
+  <polygon points="640,150 405,215 350,400 640,400" fill="#46584e"/>
+  <polygon points="640,195 455,250 415,400 640,400" fill="#2e3e36"/>
+  <!-- Turquoise Sulak river winding through gorge -->
+  <path d="M316 196 C340 235, 255 270, 325 320 C365 348, 300 375, 290 400 L372 400 C395 365, 420 330, 368 295 C322 264, 378 228, 340 196 Z" fill="url(#river1)"/>
+  <path d="M326 225 C332 252, 292 276, 336 312" fill="none" stroke="#c8fff8" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+</svg>

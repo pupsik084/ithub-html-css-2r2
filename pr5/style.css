@@ -1,0 +1,455 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Основная сцена */
+.scene {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(180deg, #56b4e9 0%, #9bdaf5 52%, #e0f5ff 74%, #6ab04c 74%, #53943a 100%);
+  overflow: hidden;
+}
+
+/* Солнце с мягким свечением */
+.sun {
+  position: absolute;
+  top: 64px;
+  right: 110px;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3a1 20%, #ffd43b 65%, #f9a825 100%);
+  box-shadow: 0 0 0 14px rgba(255, 224, 102, 0.25), 0 0 42px 12px rgba(255, 212, 59, 0.5);
+  animation: sun-pulse 4s ease-in-out infinite alternate;
+  z-index: 1;
+}
+
+/* Облака (псевдоэлементы ::before и ::after) */
+.cloud {
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 50px;
+  opacity: 0.92;
+  z-index: 2;
+}
+
+.cloud::before,
+.cloud::after {
+  content: "";
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 50%;
+}
+
+.cloud-1 {
+  top: 90px;
+  left: 12%;
+  width: 130px;
+  height: 40px;
+  animation: cloud-drift 28s linear infinite;
+}
+
+.cloud-1::before {
+  width: 58px;
+  height: 58px;
+  top: -28px;
+  left: 18px;
+}
+
+.cloud-1::after {
+  width: 44px;
+  height: 44px;
+  top: -20px;
+  right: 20px;
+}
+
+.cloud-2 {
+  top: 155px;
+  left: 55%;
+  width: 106px;
+  height: 32px;
+  opacity: 0.85;
+  animation: cloud-drift 36s linear infinite reverse;
+}
+
+.cloud-2::before {
+  width: 46px;
+  height: 46px;
+  top: -22px;
+  left: 16px;
+}
+
+.cloud-2::after {
+  width: 34px;
+  height: 34px;
+  top: -15px;
+  right: 16px;
+}
+
+/* Холмы на горизонте */
+.hills {
+  position: absolute;
+  bottom: 135px;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hills::before,
+.hills::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  border-radius: 50% 50% 0 0;
+}
+
+.hills::before {
+  left: -15%;
+  width: 78%;
+  height: 145px;
+  background: linear-gradient(180deg, #86c964 0%, #66ab49 100%);
+}
+
+.hills::after {
+  right: -18%;
+  width: 82%;
+  height: 170px;
+  background: linear-gradient(180deg, #74bd55 0%, #56963d 100%);
+}
+
+/* Домик */
+.house {
+  position: absolute;
+  bottom: 148px;
+  left: 16%;
+  width: 136px;
+  height: 92px;
+  background: linear-gradient(180deg, #fff5e1 0%, #f1dfb8 100%);
+  border: 3px solid #d5ba8a;
+  z-index: 4;
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.08);
+}
+
+/* Крыша домика */
+.house::before {
+  content: "";
+  position: absolute;
+  top: -64px;
+  left: -17px;
+  width: 0;
+  height: 0;
+  border-left: 82px solid transparent;
+  border-right: 82px solid transparent;
+  border-bottom: 64px solid #c0392b;
+}
+
+/* Дверь и окно домика */
+.house::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 20px;
+  width: 32px;
+  height: 52px;
+  background-color: #7f4f24;
+  border-radius: 4px 4px 0 0;
+  box-shadow:
+    56px -14px 0 0 #9ad9f5,
+    56px -14px 0 3px #8d5b2d;
+}
+
+/* Деревья */
+.tree {
+  position: absolute;
+  bottom: 146px;
+  width: 18px;
+  height: 62px;
+  background: linear-gradient(90deg, #6b4423, #8b5a2b);
+  border-radius: 3px;
+  z-index: 5;
+}
+
+.tree::before,
+.tree::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+}
+
+.tree::before {
+  width: 78px;
+  height: 78px;
+  top: -58px;
+  left: -30px;
+  background: radial-gradient(circle at 35% 30%, #66bb6a, #2e7d32);
+}
+
+.tree::after {
+  width: 54px;
+  height: 54px;
+  top: -78px;
+  left: -18px;
+  background: radial-gradient(circle at 35% 30%, #81c784, #388e3c);
+}
+
+.tree-1 {
+  left: 34%;
+}
+
+.tree-2 {
+  right: 22%;
+  transform: scale(1.12);
+}
+
+/* Дорога с бордюром и разметкой */
+.road {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 138px;
+  background: linear-gradient(180deg, #495057 0%, #343a40 100%);
+  border-top: 10px solid #ced4da;
+  z-index: 6;
+}
+
+.road::before {
+  content: "";
+  position: absolute;
+  top: 56px;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: repeating-linear-gradient(
+    90deg,
+    #f8f9fa 0px,
+    #f8f9fa 52px,
+    transparent 52px,
+    transparent 96px
+  );
+  opacity: 0.9;
+}
+
+/* ===================================================
+   МАШИНКА — ширина ровно 200px, выезд слева,
+   остановка ровно за 50px до правого края экрана
+   =================================================== */
+.car {
+  position: absolute;
+  bottom: 72px;
+  left: -200px;
+  width: 200px;
+  height: 94px;
+  z-index: 10;
+  animation:
+    drive-across 4s cubic-bezier(0.22, 0.61, 0.36, 1) forwards,
+    suspension-bump 0.35s ease-in-out 11;
+}
+
+/* Нижний кузов машины (200px) + фары и ручка двери */
+.car::before {
+  content: "";
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 200px;
+  height: 42px;
+  border-radius: 14px 36px 10px 10px;
+  background:
+    /* Фара спереди */
+    radial-gradient(11px 6px at 192px 21px, #fffde7 0%, #ffd43b 62%, transparent 72%),
+    /* Задний фонарь */
+    linear-gradient(90deg, #ff758f 0, #ff4d6d 7px, transparent 7px) 0 14px / 100% 11px no-repeat,
+    /* Ручка двери */
+    linear-gradient(90deg, #f1f3f5, #ced4da) 90px 11px / 15px 4px no-repeat,
+    /* Блик и декоративная полоса кузова */
+    linear-gradient(90deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)) 14px 27px / 168px 2px no-repeat,
+    /* Основной градиент кузова */
+    linear-gradient(180deg, #ef4754 0%, #d62828 60%, #9e1b22 100%);
+  box-shadow:
+    inset 0 3px 4px rgba(255, 255, 255, 0.3),
+    inset 0 -5px 0 #2b2d42;
+}
+
+/* Тень под машиной на асфальте */
+.car::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+  width: 180px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.38);
+  z-index: -1;
+}
+
+/* Верхняя кабина машины */
+.cabin {
+  position: absolute;
+  bottom: 58px;
+  left: 36px;
+  width: 108px;
+  height: 34px;
+  border-radius: 26px 38px 0 0;
+  background: linear-gradient(180deg, #f25c66 0%, #d62828 100%);
+  box-shadow: inset 0 3px 3px rgba(255, 255, 255, 0.35);
+}
+
+/* Заднее и переднее стёкла через псевдоэлементы */
+.cabin::before,
+.cabin::after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  height: 22px;
+  background: linear-gradient(135deg, #e0f7ff 0%, #8ecae6 55%, #5aa9d6 100%);
+  border: 2px solid #2b2d42;
+}
+
+.cabin::before {
+  left: 10px;
+  width: 38px;
+  border-radius: 18px 4px 2px 2px;
+}
+
+.cabin::after {
+  right: 10px;
+  width: 44px;
+  border-radius: 4px 24px 2px 2px;
+}
+
+/* Колёса */
+.wheel {
+  position: absolute;
+  bottom: 4px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #1f2226;
+  border: 4px solid #111315;
+  box-shadow: inset 0 0 0 2px #3c424a;
+  animation: wheel-spin 4s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+.wheel-back {
+  left: 26px;
+}
+
+.wheel-front {
+  right: 26px;
+}
+
+/* Литой диск со спицами */
+.wheel::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background:
+    linear-gradient(0deg, transparent 43%, #ced4da 43%, #ced4da 57%, transparent 57%),
+    linear-gradient(90deg, transparent 43%, #ced4da 43%, #ced4da 57%, transparent 57%),
+    radial-gradient(circle, #adb5bd 32%, #495057 34%, #495057 76%, #dee2e6 78%);
+}
+
+/* Центральный колпачок колеса */
+.wheel::after {
+  content: "";
+  position: absolute;
+  top: 11px;
+  left: 11px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #d62828;
+}
+
+/* Анимация движения машинки: старт за левым краем, финиш ровно за 50px до правого края */
+@keyframes drive-across {
+  0% {
+    left: -200px;
+  }
+  100% {
+    left: calc(100vw - 250px);
+  }
+}
+
+/* Вращение колёс синхронно с движением */
+@keyframes wheel-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(1080deg);
+  }
+}
+
+/* Лёгкое покачивание кузова на ходу */
+@keyframes suspension-bump {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes sun-pulse {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes cloud-drift {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(48px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .sun {
+    top: 32px;
+    right: 32px;
+    width: 64px;
+    height: 64px;
+  }
+
+  .house {
+    left: 8%;
+    transform: scale(0.85);
+    transform-origin: bottom left;
+  }
+
+  .tree-1 {
+    left: 46%;
+  }
+
+  .tree-2 {
+    right: 8%;
+  }
+}

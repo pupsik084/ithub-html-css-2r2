@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2c6f8e"/><stop offset="100%" stop-color="#b7e1ee"/></linearGradient>
+    <linearGradient id="fall4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#8de3f5"/></linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky4)"/>
+  <!-- High green plateau -->
+  <rect y="140" width="640" height="36" fill="#639a4b"/>
+  <!-- Gorge rock cliffs -->
+  <polygon points="0,168 275,168 245,400 0,400" fill="#5e5347"/>
+  <polygon points="0,168 200,168 170,400 0,400" fill="#4a4036"/>
+  <polygon points="365,168 640,168 640,400 395,400" fill="#6c6052"/>
+  <polygon points="445,168 640,168 640,400 475,400" fill="#51473c"/>
+  <!-- Gorge depth -->
+  <rect x="245" y="168" width="150" height="232" fill="#2c3e44"/>
+  <!-- Tobot waterfall -->
+  <path d="M302 162 L338 162 L352 362 L288 362 Z" fill="url(#fall4)"/>
+  <line x1="312" y1="172" x2="306" y2="352" stroke="#ffffff" stroke-width="4" opacity="0.85"/>
+  <line x1="328" y1="172" x2="334" y2="352" stroke="#e0f9ff" stroke-width="3" opacity="0.75"/>
+  <!-- Mist cloud at bottom -->
+  <ellipse cx="320" cy="370" rx="85" ry="26" fill="#e6fbff" opacity="0.85"/>
+  <ellipse cx="320" cy="382" rx="110" ry="20" fill="#ffffff" opacity="0.55"/>
+</svg>

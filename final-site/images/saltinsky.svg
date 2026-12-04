@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="beam5" x1="0.5" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#fff8d6" stop-opacity="0.7"/><stop offset="100%" stop-color="#7ee8fa" stop-opacity="0.1"/></linearGradient>
+    <linearGradient id="water5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3fcff"/><stop offset="100%" stop-color="#3bc9db"/></linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="#1e242b"/>
+  <!-- Cave walls -->
+  <path d="M0,0 H255 C235,95 160,150 185,295 L165,400 H0 Z" fill="#3a332e"/>
+  <path d="M640,0 H385 C405,95 480,150 455,295 L475,400 H640 Z" fill="#463d37"/>
+  <!-- Light opening from above -->
+  <polygon points="255,0 385,0 445,355 195,355" fill="url(#beam5)"/>
+  <!-- Underground waterfall stream -->
+  <path d="M304 0 L336 0 L346 340 L294 340 Z" fill="url(#water5)"/>
+  <!-- Cave turquoise pool -->
+  <ellipse cx="320" cy="365" rx="185" ry="42" fill="#168aad"/>
+  <ellipse cx="320" cy="355" rx="95" ry="18" fill="#90e0ef" opacity="0.8"/>
+</svg>

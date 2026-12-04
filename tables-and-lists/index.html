@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FamilyCoffee — Наше меню</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>FamilyCoffee</h1>
+        <p class="tagline">Семейная кофейня свежеобжаренного кофе</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#about">О кофейне</a>
+        <a href="#menu">Наше меню</a>
+        <a href="#steps">Как мы варим</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card-block">
+      <h2>О нашей кофейне</h2>
+      <p>
+        Добро пожаловать в <strong>FamilyCoffee</strong>! Каждый день мы готовим классические и авторские
+        кофейные напитки из зёрен 100% арабики свежей обжарки. Выбирайте любимый напиток из меню ниже
+        и дополняйте его ароматным сиропом на свой вкус.
+      </p>
+    </section>
+
+    <section id="menu" class="card-block">
+      <h2>Наше меню</h2>
+      <div class="table-wrap">
+        <table class="menu-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th>Название</th>
+              <th>Описание</th>
+              <th>Объем</th>
+              <th>Цена</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><img src="images/espresso.png" alt="ESPRESSO" width="67" height="67"></td>
+              <td><strong>ESPRESSO</strong></td>
+              <td>Насыщенный крепкий кофе для быстрого пробуждения</td>
+              <td>40 мл</td>
+              <td class="price">120 руб.</td>
+            </tr>
+            <tr>
+              <td><img src="images/latte.png" alt="LATTE" width="67" height="67"></td>
+              <td><strong>LATTE</strong></td>
+              <td>Нежный молочный напиток с эспрессо и мягкой воздушной пенкой</td>
+              <td>300 мл</td>
+              <td class="price">190 руб.</td>
+            </tr>
+            <tr>
+              <td><img src="images/americano.png" alt="AMERICANO" width="67" height="67"></td>
+              <td><strong>AMERICANO</strong></td>
+              <td>Классический чёрный кофе на основе эспрессо с добавлением горячей воды</td>
+              <td>200 мл</td>
+              <td class="price">140 руб.</td>
+            </tr>
+            <tr>
+              <td><img src="images/ice-coffee.png" alt="ICE COFFEE" width="67" height="67"></td>
+              <td><strong>ICE COFFEE</strong></td>
+              <td>Освежающий холодный кофе со льдом, молоком и лёгкими карамельными нотками</td>
+              <td>350 мл</td>
+              <td class="price">220 руб.</td>
+            </tr>
+            <tr>
+              <td><img src="images/mocha.png" alt="MOCHA" width="67" height="67"></td>
+              <td><strong>MOCHA</strong></td>
+              <td>Ароматный эспрессо с горячим шоколадом, молоком и щепоткой корицы</td>
+              <td>300 мл</td>
+              <td class="price">230 руб.</td>
+            </tr>
+            <tr>
+              <td><img src="images/cappuccino.svg" alt="CAPPUCCINO" width="67" height="67"></td>
+              <td><strong>CAPPUCCINO</strong></td>
+              <td>Сбалансированное сочетание эспрессо, тёплого молока и плотной бархатистой пены</td>
+              <td>250 мл</td>
+              <td class="price">180 руб.</td>
+            </tr>
+            <tr>
+              <td><img src="images/raf.svg" alt="RAF" width="67" height="67"></td>
+              <td><strong>RAF</strong></td>
+              <td>Сливочный десертный кофе, взбитый вместе с ванильным сахаром и сливками</td>
+              <td>300 мл</td>
+              <td class="price">240 руб.</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td></td>
+              <td><strong>Сиропы на выбор</strong></td>
+              <td>
+                <ul class="syrup-list">
+                  <li>Карамельный</li>
+                  <li>Шоколадный</li>
+                  <li>Ореховый</li>
+                  <li>Банановый</li>
+                  <li>Кокосовый</li>
+                </ul>
+              </td>
+              <td>5 мл</td>
+              <td class="price">40 руб.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section id="steps" class="card-block">
+      <h2>Как мы готовим ваш кофе</h2>
+      <ol class="steps-list">
+        <li>Выбираем свежеобжаренные зёрна арабики и выполняем помол прямо перед приготовлением.</li>
+        <li>Варим идеальный шот эспрессо при температуре 93&nbsp;&deg;C и давлении 9 бар.</li>
+        <li>Взбиваем холодное молоко или сливки до шелковистой микропены.</li>
+        <li>Подаём напиток горячим или со льдом и добавляем выбранный сироп.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer id="contacts" class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 FamilyCoffee. Все права защищены.</p>
+      <p>Ежедневно с 08:00 до 22:00</p>
+    </div>
+  </footer>
+</body>
+</html>

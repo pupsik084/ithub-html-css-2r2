@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 67 67" width="67" height="67">
+  <defs>
+    <radialGradient id="capBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5a2b"/>
+      <stop offset="100%" stop-color="#4e2c14"/>
+    </radialGradient>
+    <radialGradient id="capFoam" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#fffaf2"/>
+      <stop offset="75%" stop-color="#e8d0b3"/>
+      <stop offset="100%" stop-color="#b5804f"/>
+    </radialGradient>
+  </defs>
+  <circle cx="33.5" cy="33.5" r="33.5" fill="url(#capBg)"/>
+  <circle cx="33.5" cy="33.5" r="24" fill="#f3ebe1"/>
+  <circle cx="33.5" cy="33.5" r="20.5" fill="url(#capFoam)"/>
+  <!-- Latte art rosetta -->
+  <path d="M33.5 22 C28 27, 27 33, 33.5 39 C40 33, 39 27, 33.5 22 Z" fill="#a86d3b" opacity="0.75"/>
+  <path d="M33.5 26 C30.5 29.5, 30.5 33, 33.5 36.5 C36.5 33, 36.5 29.5, 33.5 26 Z" fill="#fffaf2"/>
+  <line x1="33.5" y1="39" x2="33.5" y2="45" stroke="#8a5226" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="24" cy="27" r="1.2" fill="#7c471f" opacity="0.6"/>
+  <circle cx="43" cy="29" r="1" fill="#7c471f" opacity="0.6"/>
+  <circle cx="27" cy="43" r="1.1" fill="#7c471f" opacity="0.5"/>
+</svg>
